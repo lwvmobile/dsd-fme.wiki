@@ -21,7 +21,7 @@ From CMD:
 * `wsl.exe  DEBIAN_FRONTEND=noninteractive sudo apt upgrade -y`
 * `wsl.exe DEBIAN_FRONTEND=noninteractive TZ=Etc/UTC sudo apt install -y git make cmake socat libitpp-dev libsndfile1-dev portaudio19-dev gcc g++ sox  librtlsdr-dev libncurses5-dev libncursesw5-dev pulseaudio libpulse-dev`
 * `wsl.exe git clone --branch pulseaudio https://github.com/lwvmobile/dsd-fme `
-* `wsl.exe git clone https://github.com/szechyjs/mbelib`
+* `wsl.exe git clone https://github.com/lwvmobile/mbelib`
 * `cd ..`
 * `cd ..`
 * `wsl.exe cd mbelib; mkdir build; cd build; cmake .. ; make; sudo make install; cp libmbe* /usr/lib`
