@@ -1,9 +1,9 @@
 You can download the full package from here: [Download](https://drive.google.com/file/d/1ba7sYe4eScuTZFDYSciWJmpKHULrgdSW/view?usp=sharing)
 
 # INSTALLATION
-1 - Run Prerequisites.bat with elevated privileges (as administrator)
-2 - Reboot
-3 - Run Install.bat
+1. Run Prerequisites.bat with elevated privileges (as administrator)
+1. Reboot
+1. Run Install.bat
 
 If something is not working try to install "wsl_update_x64.msi", reboot and retry last point (3)
 
