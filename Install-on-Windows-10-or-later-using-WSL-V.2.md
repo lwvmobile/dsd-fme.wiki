@@ -1,10 +1,37 @@
-Windows pre-requisites:
-`dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`
-`dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart`
-`DISM /Online /Enable-Feature /All /FeatureName:Microsoft-Hyper-V /norestart`
+You can download the full package from here:
 
-`%~dp0/python.exe /quiet InstallAllUsers=1 PrependPath=1`
-`msiexec /i %~dp0/linux_kernel.msi /quiet /qn /norestart /log c:\path\to\install.log`
-`cls`
-`echo Riavviare il computer prima di procedere all'installazione. Verificare che sia abilitata la virutalizzazione nel BIOS`
-`pause > nul`
+INSTALLATION
+1 - Run Prerequisites.bat with elevated privileges (as administrator)
+2 - Reboot
+3 - Run Install.bat
+
+If something is not working try to install "wsl_update_x64.msi", reboot and retry last point (3)
+
+
+
+
+
+RUN
+- if you want "Live" decoding use "StartLiveDecoder.bat" under %userprofile%:
+	- look in %userprofile%/OUT folder, you will find:
+		- decoded live.wav track with decoded output
+		- log
+		
+NB: default configuration runs on Line 1 Virtual Audio Cable (software provided as VAC here), if you don't you have to edit sender.py at line 41, replace 'Line 1 (Virtual Audio Cable)' with your preferred interface
+To list all audio interface you can run list_input.py
+
+- if you want "Offline wav" decoding:
+	- move your wav files to %userprofile%/IN   (don't worry for sample rate, channels,... everything will be converted before the decode process)
+	- use "StartDecoder.bat" under %userprofile%
+	- look in %userprofile%/OUT folder, you will find:
+		- original wav track
+		- decoded wav track
+		- MBE files
+		- log
+
+
+
+KNOWN ISSUES
+- no link created on desktop
+- no realtime audio output
+
