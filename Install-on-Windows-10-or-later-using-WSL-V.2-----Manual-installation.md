@@ -7,7 +7,9 @@
 * Reboot
 
 # WSL INSTALL (all these commands need user prompt, so don't run them as administrator)
-wsl --set-default-version 2
+* `wsl --set-default-version 2`
+* Download Ubuntu [20.04](https://www.microsoft.com/store/apps/9n6svws3rx71)/[22.04](https://www.microsoft.com/store/apps/9PN20MSR04DW) WSL Appx Bundle
+
 
 
 
