@@ -14,6 +14,12 @@
 From CMD:
 * cd to extracted x64 Ubuntu files
 * `Ubuntu.exe install --root`
+* `wsl.exe git clone --branch pulseaudio https://github.com/lwvmobile/dsd-fme `
+* `wsl.exe git clone https://github.com/szechyjs/mbelib`
+* `cd ..`
+* `cd ..`
+* `wsl.exe cd mbelib; mkdir build; cd build; cmake .. ; make; sudo make install; cp libmbe* /usr/lib`
+* `wsl.exe cd dsd-fme; mkdir build; cd build; cmake .. ; make; sudo make install`
 
 
 # DSD-FME INSTALL (all these commands need user prompt, so don't run them as administrator)
