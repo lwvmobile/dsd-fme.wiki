@@ -1,6 +1,6 @@
 Welcome to the dsd-fme wiki!
 
-[Linux Installation Guide](https://github.com/lwvmobile/dsd-fme/wiki/Install-on-Ubuntu-20.04-and-22.04)
+[Linux Installation Guide](https://github.com/lwvmobile/dsd-fme/wiki/Install-on-Linux)
 
 [Windows 10 and later Installation Guide (Fully automated)](https://github.com/lwvmobile/dsd-fme/wiki/Install-on-Windows-10-or-later-using-WSL-V.2-----Fully-automated-installation)
 
