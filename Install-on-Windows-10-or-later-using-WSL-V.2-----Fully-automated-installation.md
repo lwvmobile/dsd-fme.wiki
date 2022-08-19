@@ -3,7 +3,7 @@ You can download the full package from here: [Download](https://drive.google.com
 # INSTALLATION
 1. Run Prerequisites.bat with elevated privileges (as administrator)
 1. Reboot
-1. Run Install.bat
+1. Run Install.bat (as local user)
 
 If something is not working try to install "wsl_update_x64.msi", reboot and retry last point (3)
 
