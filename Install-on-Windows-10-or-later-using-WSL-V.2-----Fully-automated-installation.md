@@ -1,4 +1,4 @@
-You can download the full package from here:
+You can download the full package from here: [Download](https://drive.google.com/file/d/1ba7sYe4eScuTZFDYSciWJmpKHULrgdSW/view?usp=sharing)
 
 INSTALLATION
 1 - Run Prerequisites.bat with elevated privileges (as administrator)
