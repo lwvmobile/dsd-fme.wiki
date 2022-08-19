@@ -1,6 +1,6 @@
 You can download the full package from here: [Download](https://drive.google.com/file/d/1ba7sYe4eScuTZFDYSciWJmpKHULrgdSW/view?usp=sharing)
 
-INSTALLATION
+# INSTALLATION
 1 - Run Prerequisites.bat with elevated privileges (as administrator)
 2 - Reboot
 3 - Run Install.bat
@@ -11,7 +11,7 @@ If something is not working try to install "wsl_update_x64.msi", reboot and retr
 
 
 
-RUN
+# RUN
 - if you want "Live" decoding use "StartLiveDecoder.bat" under %userprofile%:
 	- look in %userprofile%/OUT folder, you will find:
 		- decoded live.wav track with decoded output
@@ -31,7 +31,7 @@ To list all audio interface you can run list_input.py
 
 
 
-KNOWN ISSUES
+## KNOWN ISSUES
 - no link created on desktop
 - no realtime audio output
 
