@@ -29,6 +29,7 @@ From CMD:
 
 
 # WSL AUDIO OUTPUT
+ON WINDOWS:
 * Download Pulse for Windows here: [Download](http://bosmans.ch/pulseaudio/pulseaudio-1.1.zip)
 * Unzip pulseaudio to C:\
 * Create a config.pa file under C:\pulse and paste these lines:
@@ -41,4 +42,8 @@ load-module module-waveout sink_name=output source_name=input record=0
 
 * Download NSSM from here: [Download](https://nssm.cc/release/nssm-2.24.zip)
 * Exctract nssm-x.x\win64\nssm.exe
-* nssm.exe install PulseAudio C:\pulse\bin\pulseaudio.exe -F C:\pulse\config.pa
+* nssm.exe install PulseAudio C:\pulse\bin\pulseaudio.exe -F C:\pulse\config.pa  (as admin of course)
+* net start pulseaudio
+
+ON WSL:
+* 
