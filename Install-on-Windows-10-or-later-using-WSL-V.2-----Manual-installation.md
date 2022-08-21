@@ -46,4 +46,10 @@ load-module module-waveout sink_name=output source_name=input record=0
 * net start pulseaudio
 
 ON WSL:
-* 
+* Edit ~/.bashrc and add these lines:
+
+export HOST_IP="$(ip route |awk '/^default/{print $3}')"
+
+export PULSE_SERVER="tcp:$HOST_IP"
+
+* source ~/.bashrc
