@@ -34,7 +34,9 @@ From CMD:
 * Create a config.pa file under C:\pulse and paste these lines:
 
 load-module module-native-protocol-tcp auth-ip-acl=127.0.0.1;172.16.0.0/12
+
 load-module module-esound-protocol-tcp auth-ip-acl=127.0.0.1;172.16.0.0/12
+
 load-module module-waveout sink_name=output source_name=input record=0
 
 * Download NSSM from here: [Download](https://nssm.cc/release/nssm-2.24.zip)
