@@ -32,9 +32,10 @@ To list all audio interface you can run list_input.py
 
 
 ## KNOWN ISSUES
-- no realtime audio output
+
 
 ## BUGFIX
 * wav file with spaces (correction date 21 Aug 2022)
 * no link created on desktop (correction date 21 Aug 2022)
+* no realtime audio output (correction date 21 Aug 2022)
 
