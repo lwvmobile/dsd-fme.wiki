@@ -2,6 +2,12 @@
 ## WINDOWS 7
 You need to install Docker toolbox for windows, you can download it from here: [Download](https://github.com/docker-archive/toolbox/releases/download/v19.03.1/DockerToolbox-19.03.1.exe)
 
+## WINDOWS 10 (but WSL v.2 is reccomended)
+
+## Ubuntu 18.04 and later
+* `sudo apt-get update`
+* `sudo apt-get install -y ca-certificates curl gnupg lsb-release`
+
 
 # INSTALLATION
 Here the Dockerfile do create the container.
