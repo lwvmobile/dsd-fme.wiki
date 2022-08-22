@@ -5,6 +5,7 @@ Welcome to the dsd-fme wiki!
 [Windows 10 and later Installation Guide (Fully automated)](https://github.com/lwvmobile/dsd-fme/wiki/Install-on-Windows-10-or-later-using-WSL-V.2-----Fully-automated-installation)
 
 [Windows 10 and later Installation Guide (Manual Install)](https://github.com/lwvmobile/dsd-fme/wiki/Install-on-Windows-10-or-later-using-WSL-V.2-----Manual-installation)
+[Docker Container (Workink also on Windows 7)](https://github.com/lwvmobile/dsd-fme/wiki/Docker-container-(working-also-on-windows-7))
 
 # Notes
 DSD-FME on Windows 10 on WSL 2 is running very well, you can pass to it wav file input and/or live audio streaming
