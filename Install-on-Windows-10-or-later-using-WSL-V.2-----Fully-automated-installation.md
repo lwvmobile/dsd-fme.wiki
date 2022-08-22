@@ -32,6 +32,8 @@ To list all audio interface you can run list_input.py
 
 
 ## KNOWN ISSUES
+* StartLiveDecoder working dir link (link not working well)
+* Install folder issue (part of the program require the install folder)
 
 
 ## BUGFIX
