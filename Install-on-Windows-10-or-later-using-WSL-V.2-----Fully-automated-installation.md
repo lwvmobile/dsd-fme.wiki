@@ -21,14 +21,16 @@ NB: default configuration runs on Line 1 Virtual Audio Cable (software provided 
 To list all audio interface you can run list_input.py
 
 - if you want "Offline wav" decoding:
-	- move your wav files to %userprofile%/IN   (don't worry for sample rate, channels,... everything will be converted before the decode process)
-	- use "StartDecoder.bat" under %userprofile%
-	- look in %userprofile%/OUT folder, you will find:
+	- move your wav files to %userprofile%/DMR/IN   (don't worry for sample rate, channels,... everything will be converted before the decode process)
+	- use "StartDecoder.bat" under %userprofile%/DMR/
+	- look in %userprofile%/DMR/OUT folder, you will find:
 		- original wav track
 		- decoded wav track
 		- MBE files
 		- log
 
+
+ALL LINK ARE ON DESKTOP IN DMR FOLDER!
 
 
 ## KNOWN ISSUES
