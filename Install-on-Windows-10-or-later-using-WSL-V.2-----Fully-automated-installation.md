@@ -35,6 +35,7 @@ To list all audio interface you can run list_input.py
 * StartLiveDecoder working dir link (link not working well)
 * Install folder issue (part of the program require the install folder)
 * Live not working in WSL v.1
+* Require wsl_update_x64.msi manual installation
 
 
 ## BUGFIX
