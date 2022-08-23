@@ -43,3 +43,7 @@ To list all audio interface you can run list_input.py
 * link creation on desktop (correction date 22 Aug 2022)
 * realtime audio output (correction date 21 Aug 2022)
 
+## TEST
+Tested on:
+* Windows 10
+* Windows 11
