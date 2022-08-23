@@ -32,8 +32,6 @@ To list all audio interface you can run list_input.py
 
 
 ## KNOWN ISSUES
-* StartLiveDecoder working dir link (link not working well) -> new release in next days
-* Install folder issue (part of the program require the install folder) -> new release in next days
 * Live not working in WSL v.1
 * Require wsl_update_x64.msi manual installation
 
@@ -42,6 +40,8 @@ To list all audio interface you can run list_input.py
 * wav file with spaces (correction date 21 Aug 2022)
 * link creation on desktop (correction date 22 Aug 2022)
 * realtime audio output (correction date 21 Aug 2022)
+* StartLiveDecoder working dir link (correction date 23 Aug 2022)
+* Install folder issue (correction date 23 Aug 2022)
 
 ## TEST
 Tested on:
