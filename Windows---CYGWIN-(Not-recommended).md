@@ -2,7 +2,7 @@ You can download the full package from here: [Download](https://drive.google.com
 
 # INSTALLATION
 1. Install libusb-win32 with the provided .exe
-1. Run "2 - Install.bat" with elevated privileges (as administrator)
+1. Run "2 - Install-Cygwin.bat" with elevated privileges (as administrator)
 1. Wait...
 
 
