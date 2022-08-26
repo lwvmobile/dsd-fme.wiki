@@ -12,40 +12,18 @@ You can download the full package from here: [Download](https://drive.google.com
 
 
 # RUN
-- if you want "Live" decoding use "StartLiveDecoder.bat" under %userprofile%:
-	- look in %userprofile%/OUT folder, you will find:
-		- decoded live.wav track with decoded output
-		- log
+- launch Cygwin console and execute dsd-fme
 		
-NB: default configuration runs on Line 1 Virtual Audio Cable (software provided as VAC here), if you don't you have to edit sender.py at line 41, replace 'Line 1 (Virtual Audio Cable)' with your preferred interface
-To list all audio interface you can run list_input.py
-
-- if you want "Offline wav" decoding:
-	- move your wav files to %userprofile%/DMR/IN   (don't worry for sample rate, channels,... everything will be converted before the decode process)
-	- use "StartDecoder.bat" under %userprofile%/DMR/
-	- look in %userprofile%/DMR/OUT folder, you will find:
-		- original wav track
-		- decoded wav track
-		- MBE files
-		- log
-
-
-ALL LINK ARE ON DESKTOP IN DMR FOLDER!
-
 
 ## KNOWN ISSUES
-* Live not working in WSL v.1
-* Require wsl_update_x64.msi manual installation
+* Works only with Cygwin64
 
 
 ## BUGFIX
-* wav file with spaces (correction date 21 Aug 2022)
-* link creation on desktop (correction date 22 Aug 2022)
-* realtime audio output (correction date 21 Aug 2022)
-* StartLiveDecoder working dir link (correction date 23 Aug 2022)
-* Install folder issue (correction date 23 Aug 2022)
+
 
 ## TEST
 Tested on:
+* Windows 7
 * Windows 10
 * Windows 11
