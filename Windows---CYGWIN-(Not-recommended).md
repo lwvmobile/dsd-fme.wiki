@@ -6,7 +6,7 @@ You can download the full 64bit package from here: [Download 64bit](https://driv
 
 
 # INSTALLATION 32 bit
-You can download the full 32bit package from here: [Download 32bit](https://drive.google.com/file/d/1fdGOPI90z9QbBpqvd3Aa2E2grGh0LA31/view?usp=sharing). I also included the Cygwin repository cache because some packages could be not available online.
+You can download the full 32bit package from here: [Download 32bit](https://drive.google.com/file/d/1-2e45hENFRlXc349IuDQZLabjsglI3fE/view?usp=sharing). I also included the Cygwin repository cache because some packages could be not available online.
 1. Install libusb-win32 with the provided .exe
 1. Run "2 - Install-Cygwin.bat" 
 1. Wait...
