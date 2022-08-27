@@ -6,7 +6,7 @@ Welcome to the dsd-fme wiki!
 
 [Windows 10 and later Installation Guide (Manual Install)](https://github.com/lwvmobile/dsd-fme/wiki/Install-on-Windows-10-or-later-using-WSL-V.2-----Manual-installation)
 
-[Docker Container (Workink also on Windows 7)](https://github.com/lwvmobile/dsd-fme/wiki/Docker-container-(working-also-on-windows-7))
+[Docker Container (Working also on Windows 7)](https://github.com/lwvmobile/dsd-fme/wiki/Docker-container-(working-also-on-windows-7))
 
 [Cygwin - not reccomended (Working with Windows XP 32/64bit and later)](https://github.com/lwvmobile/dsd-fme/wiki/Windows---CYGWIN-(Not-recommended))
 
