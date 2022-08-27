@@ -8,7 +8,7 @@ Welcome to the dsd-fme wiki!
 
 [Docker Container (Workink also on Windows 7)](https://github.com/lwvmobile/dsd-fme/wiki/Docker-container-(working-also-on-windows-7))
 
-[Cygwin - not reccomended (Working with Windows XP 64bit and later)](https://github.com/lwvmobile/dsd-fme/wiki/Windows---CYGWIN-(Not-recommended))
+[Cygwin - not reccomended (Working with Windows XP 32/64bit and later)](https://github.com/lwvmobile/dsd-fme/wiki/Windows---CYGWIN-(Not-recommended))
 
 # Notes
 DSD-FME on Windows 10 on WSL 2 is running very well, you can pass to it wav file input and/or live audio streaming
