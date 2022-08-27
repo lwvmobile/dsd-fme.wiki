@@ -1,13 +1,15 @@
-You can download the full package from here: [Download](https://drive.google.com/file/d/1fdGOPI90z9QbBpqvd3Aa2E2grGh0LA31/view?usp=sharing)
-
-# INSTALLATION
+# INSTALLATION 64 bit
+You can download the full 64bit package from here: [Download 64bit](https://drive.google.com/file/d/1fdGOPI90z9QbBpqvd3Aa2E2grGh0LA31/view?usp=sharing)
 1. Install libusb-win32 with the provided .exe
 1. Run "2 - Install-Cygwin.bat" 
 1. Wait...
 
 
-
-
+# INSTALLATION 32 bit
+You can download the full 32bit package from here: [Download 32bit](https://drive.google.com/file/d/1fdGOPI90z9QbBpqvd3Aa2E2grGh0LA31/view?usp=sharing). I also included the Cygwin repository cache because some packages could be not available online.
+1. Install libusb-win32 with the provided .exe
+1. Run "2 - Install-Cygwin.bat" 
+1. Wait...
 
 
 
@@ -16,7 +18,7 @@ You can download the full package from here: [Download](https://drive.google.com
 		
 
 ## KNOWN ISSUES
-* Works only with Cygwin64
+* 32bit version is using an old Cygwin version and it may not be supported for future releases
 
 
 ## BUGFIX
