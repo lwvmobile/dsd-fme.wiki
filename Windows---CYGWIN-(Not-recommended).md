@@ -14,7 +14,7 @@ You can download the full 32bit package from here: [Download 32bit](https://driv
 
 
 # RUN
-- launch Cygwin console and execute dsd-fme
+- launch Cygwin console and execute dsd-fme or use StartDSD-FME batch from Desktop (only for x64 users)
 		
 
 ## KNOWN ISSUES
@@ -22,6 +22,7 @@ You can download the full 32bit package from here: [Download 32bit](https://driv
 
 
 ## BUGFIX
+- install issue on both installer (correction date 01/09/2022)
 
 
 ## TEST
