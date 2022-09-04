@@ -1,4 +1,6 @@
 # PRE-REQUISITES (all these commands need an elevated prompt, so run them as administrator):
+If you are running Home Edition please foolow [this](https://www.how2shout.com/how-to/download-and-install-hyper-v-on-windows-10-home.html) guide before proceed
+
 * `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`
 * `dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart`
 * `DISM /Online /Enable-Feature /All /FeatureName:Microsoft-Hyper-V /norestart`
