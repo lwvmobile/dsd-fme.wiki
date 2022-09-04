@@ -1,11 +1,14 @@
 You can download the full package from here: [Download](https://drive.google.com/file/d/1ba7sYe4eScuTZFDYSciWJmpKHULrgdSW/view?usp=sharing)
 
 # INSTALLATION
+If you are running Home Edition please foolow [this](https://www.how2shout.com/how-to/download-and-install-hyper-v-on-windows-10-home.html) guide before proceed with point 1
+
 1. Run Prerequisites.bat with elevated privileges (as administrator)
 1. Reboot
 1. Run Install.bat (as local user)
 
 If something is not working try to install "wsl_update_x64.msi", reboot and retry last point (3)
+
 
 
 
@@ -36,6 +39,7 @@ ALL LINK ARE ON DESKTOP IN DMR FOLDER!
 ## KNOWN ISSUES
 * Live not working in WSL v.1
 * Require wsl_update_x64.msi manual installation
+* You need to follow [this](https://www.how2shout.com/how-to/download-and-install-hyper-v-on-windows-10-home.html) guide if you are running Home Edition
 
 
 ## BUGFIX
