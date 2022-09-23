@@ -39,7 +39,7 @@ Build and Install ITPP - ONLY IF NOT IN REPO!!
 * `mkdir build`
 * `cd build`
 * `cmake ..`
-* `make -j `nproc``
+* `make`
 * `sudo make install`
 * `sudo ldconfig`
 * `cd ..`
@@ -52,7 +52,7 @@ MBELib is considered a requirement in this build. You must read this notice prio
 * `mkdir build`
 * `cd build`
 * `cmake ..`
-* `make -j `nproc``
+* `make`
 * `sudo make install`
 * `sudo ldconfig`
 * `cd ..`
@@ -66,10 +66,14 @@ Finish by running these steps to clone and build DSD-FME w/ pulseaudio support.
 * `git checkout remotes/origin/pulseaudio`
 * `git checkout -b pulseaudio`
 * `git branch -a #double check to see if you are on pulseaudio branch`
+* `sudo cp tone8.wav /usr/share/`
+* `sudo cp tone24.wav /usr/share/`
+* `sudo chmod 777 /usr/share/tone8.wav`
+* `sudo chmod 777 /usr/share/tone24.wav`
 * `mkdir build`
 * `cd build`
 * `cmake ..`
-* `make -j `nproc``
+* `make`
 * `##only run make install if you don't have another version already installed##`
 * `sudo make install`
 * `sudo ldconfig`
@@ -88,6 +92,6 @@ Already have this branch, and just want to pull the latest build? You can run th
 * `##cd into your build folder##`
 * `cd build`
 * `cmake ..`
-* `make -j `nproc``
+* `make`
 * `sudo make install`
 * `sudo ldconfig`
