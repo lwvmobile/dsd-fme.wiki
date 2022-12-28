@@ -1,3 +1,6 @@
+WARNING: Link contains references to 'pulseaudio' branch, please remove any references in code prior to running; use the main branch;
+remove any references to --branch pulseaudio before running.
+
 You can download the full package from here: [Download](https://drive.google.com/file/d/1ba7sYe4eScuTZFDYSciWJmpKHULrgdSW/view?usp=sharing)
 
 # INSTALLATION
