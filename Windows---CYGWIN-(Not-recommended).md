@@ -1,3 +1,5 @@
+WARNING: Links contain references to 'pulseaudio' branch, please remove any references in code prior to running; use the main branch; remove any references to --branch pulseaudio before running.
+
 # INSTALLATION 64 bit
 You can download the full 64bit package from here: [Download 64bit](https://drive.google.com/file/d/1fdGOPI90z9QbBpqvd3Aa2E2grGh0LA31/view?usp=sharing)
 1. Install libusb-win32 with the provided .exe
